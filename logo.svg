@@ -1,0 +1,10 @@
+<svg width="160" height="42" viewBox="0 0 160 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="3" y="6" width="30" height="30" rx="9" fill="#F97316"/>
+  <path d="M18 11.7l8.2 4.6v9.3L18 30.3l-8.2-4.7v-9.3L18 11.7z" fill="white" opacity=".22"/>
+  <path d="M14.4 19.2h7.2a2.8 2.8 0 012.8 2.8v2a2.8 2.8 0 01-2.8 2.8h-7.2a2.8 2.8 0 01-2.8-2.8v-2a2.8 2.8 0 012.8-2.8z" fill="white"/>
+  <circle cx="15.7" cy="23" r="1.1" fill="#F97316"/>
+  <circle cx="20.3" cy="23" r="1.1" fill="#F97316"/>
+  <path d="M18 17.8v-3.2" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="18" cy="14.2" r="1.4" fill="white"/>
+  <text x="43" y="27" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" fill="#111827">SiteBot</text>
+</svg>
